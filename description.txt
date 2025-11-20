@@ -1,0 +1,14 @@
+Description of my place in plain language:
+A tea farm in the ‘tea capital’ of India- Munnar. It is spread across rolling hills of varying heights, covered with rows of tea planted in neat, repeating lines. There are narrow dirt paths to walk between the planted rows. More hills and mountains are visible in the far distance. Tall silver oak trees line the mountains. The Sun shines in the sky.
+
+
+A reflection on how accurately I feel like you have executed the description to a p5.js sketch
+I think I did an okay job. I feel like I could have done more with details and advanced functions. For example, I wanted to make the trees wind around each of the hills over the curves in their own rows, but I wasn't able to figure that out. I think, for my limited knowledge, I did the best I could and the essence of the description comes through in my sketch. Instead of the tree rows, I decided to be more abstract and add a few silver trees, abstractly represnting 'silver oak trees'. 
+
+
+A reflection on the limitations of my knowledge of p5 and how that may have impacted my ability to make an image:
+I definitely felt very lost at the start of this project. This is my first time using p5, but also my first time doing any sort of coding at all. It's a completely new world, and I'm still trying to get used to the digital language and understand how everything works. There were a few times when I wanted to add things that I just wasn't able to properly make work. I'm sure that with more experience and practice I'll be able to make a much better sketch, for this same description.
+
+
+How I felt executing the project:
+I felt nervous and excited. It's all new, so its scary, and sometimes I felt quite disappointed that I couldn't understand things. But on the other hand, it's very exciting to start learning p5 and coding in general, and I enjoyed it a lot in the moments that I knew what I was doing. I'm looking forward to improving, so I feel that fun more! :) 
